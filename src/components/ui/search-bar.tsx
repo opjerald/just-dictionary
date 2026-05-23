@@ -118,7 +118,7 @@ export function SearchBar({
 				}
 			}}
 		>
-			<Search size={20} className="absolute left-5 top-6 text-green-500 z-10" />
+			<Search size={20} className="absolute left-5 top-1/2 -translate-y-1/2 text-green-500 z-10" />
 			<PlaceholdersAndVanishInput
 				placeholders={placeholders}
 				initialValue={initialValue}

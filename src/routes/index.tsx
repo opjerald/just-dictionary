@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 import { SearchBar } from "#/components/ui/search-bar.tsx";
 
 const DESC =
-	"Search any word instantly and get its pronunciation, part of speech, definitions, examples, synonyms, and antonyms.";
+	"Definitions, pronunciations, synonyms, and examples — for every word.";
 
 export const Route = createFileRoute("/")({
 	component: Home,
@@ -34,36 +34,58 @@ function Home() {
 
 	return (
 		<div className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden px-4">
-			<div className="w-full flex flex-col items-center gap-4">
-				<motion.h2
-					className="z-10 mx-auto max-w-4xl text-center text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold bg-linear-to-r from-green-500 to-primary bg-clip-text text-transparent pb-2"
+			<div className="w-full flex flex-col items-center">
+				<motion.div
+					className="mb-8 rounded-full px-4 py-1.5 z-10"
+					style={{
+						background: "var(--chip-bg)",
+						border: "1px solid var(--chip-line)",
+					}}
+					initial={{ opacity: 0, y: 10 }}
+					animate={{ opacity: 1, y: 0 }}
+					transition={{ duration: 0.5, ease }}
+				>
+					<span className="island-kicker">Your everyday dictionary</span>
+				</motion.div>
+
+				<motion.h1
+					className="display-title z-10 mx-auto max-w-3xl text-center text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-none tracking-tight mb-5"
 					initial={{ opacity: 0, y: 24 }}
 					animate={{ opacity: 1, y: 0 }}
-					transition={{ duration: 0.7, ease }}
+					transition={{ duration: 0.7, ease, delay: 0.08 }}
 				>
-					Just Dictionary
-				</motion.h2>
+					<span className="text-green-500 font-medium">
+						Just
+					</span>{" "}
+					<span className="text-(--sea-ink) font-bold">
+						Dictionary
+					</span>
+				</motion.h1>
 
 				<motion.p
-					className="relative z-10 mx-auto mt-2 max-w-xl text-center text-sm sm:text-base text-neutral-800 dark:text-neutral-500"
-					initial={{ opacity: 0, y: 18 }}
+					className="relative z-10 mx-auto mb-10 max-w-sm text-center text-sm sm:text-base"
+					style={{ color: "var(--sea-ink-soft)" }}
+					initial={{ opacity: 0, y: 16 }}
 					animate={{ opacity: 1, y: 0 }}
-					transition={{ duration: 0.6, ease, delay: 0.12 }}
+					transition={{ duration: 0.6, ease, delay: 0.16 }}
 				>
-					There is nothing really special about this page, this is just your
-					simple, regular, everyday dictionary.
+					Definitions, pronunciations, synonyms, and examples — all in one
+					place.
 				</motion.p>
 
 				<motion.div
-					className="max-w-4xl w-full mt-2"
-					initial={{ opacity: 0, y: 14 }}
+					className="max-w-2xl w-full"
+					initial={{ opacity: 0, y: 12 }}
 					animate={{ opacity: 1, y: 0 }}
-					transition={{ duration: 0.6, ease, delay: 0.22 }}
+					transition={{ duration: 0.6, ease, delay: 0.26 }}
 				>
 					<SearchBar
 						placeholders={placeholders}
 						onSubmit={(word) =>
-							router.navigate({ to: "/definition/$word", params: { word: word.toLowerCase() } })
+							router.navigate({
+								to: "/definition/$word",
+								params: { word: word.toLowerCase() },
+							})
 						}
 					/>
 				</motion.div>

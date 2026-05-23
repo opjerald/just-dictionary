@@ -13,7 +13,7 @@ export const Route = createRootRoute({
 			{
 				name: "description",
 				content:
-					"A clean, fast dictionary. Look up any word for its pronunciation, definitions, synonyms, antonyms, and origin.",
+					"There is nothing really special about this page, this is just your simple, regular, everyday dictionary.",
 			},
 			{ name: "robots", content: "index, follow" },
 			// Open Graph defaults
@@ -26,7 +26,7 @@ export const Route = createRootRoute({
 			{
 				property: "og:description",
 				content:
-					"A clean, fast dictionary. Look up any word for its pronunciation, definitions, synonyms, antonyms, and origin.",
+					"There is nothing really special about this page, this is just your simple, regular, everyday dictionary.",
 			},
 			// Twitter defaults
 			{ name: "twitter:card", content: "summary" },
@@ -34,7 +34,7 @@ export const Route = createRootRoute({
 			{
 				name: "twitter:description",
 				content:
-					"A clean, fast dictionary. Look up any word for its pronunciation, definitions, synonyms, antonyms, and origin.",
+					"There is nothing really special about this page, this is just your simple, regular, everyday dictionary.",
 			},
 		],
 		links: [
