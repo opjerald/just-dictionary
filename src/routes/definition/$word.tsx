@@ -90,7 +90,7 @@ function Word() {
 							animate={{ opacity: 1, scale: 1, y: 0 }}
 							transition={{ duration: 0.55, ease, delay: 0.1 }}
 						>
-							<h2 className="text-2xl uppercase sm:text-3xl font-bold bg-linear-to-r from-green-500 to-primary bg-clip-text text-transparent">
+							<h2 className="text-2xl uppercase sm:text-3xl font-bold bg-linear-to-r from-green-500 to-(--sea-ink) bg-clip-text text-transparent">
 								{data.title}
 							</h2>
 							<p className="text-muted-foreground text-sm sm:text-base max-w-md">
@@ -105,7 +105,7 @@ function Word() {
 							{/* Word header */}
 							<motion.div className="flex flex-col gap-1 sm:gap-2" {...fadeUp(0.08)}>
 								<div className="flex items-center gap-3 sm:gap-4 flex-wrap">
-									<h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold bg-linear-to-r from-green-500 to-primary bg-clip-text text-transparent display-title pb-2">
+									<h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold bg-linear-to-r from-green-500 to-(--sea-ink) bg-clip-text text-transparent display-title pb-2">
 										{data.word}
 									</h1>
 									{data.phonetics?.find((p) => p.audio) && (
